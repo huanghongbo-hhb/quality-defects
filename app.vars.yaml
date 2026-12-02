@@ -1,0 +1,4 @@
+healthPath: /healthz
+ingressPath: /quality-defects
+port: 8080
+replicas: 1

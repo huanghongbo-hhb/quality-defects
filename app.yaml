@@ -1,0 +1,21 @@
+apiVersion: ai-app/v1
+codeAccess:
+    mode: managed
+environment: trial
+metadata:
+    annotations:
+        ai-app.io/repo: git@github.com:huanghongbo-hhb/quality-defects.git
+    labels:
+        ai-app: quality-defects
+        ai-app-archetype: web
+        ai-app-owner: huanghongbo
+project: quality-apps
+repository:
+    codehost: github
+    defaultBranch: main
+    name: quality-defects
+    namespace: huanghongbo-hhb
+service:
+    buildTemplateKey: ai-dockerfile-build-uat
+    name: quality-defects-web
+    templateKey: ai-managed-web-uat
