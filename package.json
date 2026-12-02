@@ -1,0 +1,9 @@
+{
+  "name": "quality-defects",
+  "version": "1.0.0",
+  "description": "质量缺陷看板：缺陷自动归类、模块分布与风险预警",
+  "main": "server.mjs",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.mjs" }
+}
