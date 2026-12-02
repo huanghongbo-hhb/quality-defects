@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>质量缺陷看板</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>质量缺陷看板</h1><p>近两周质量缺陷 · 自动归类与风险预警</p></header>
+<section id="kpis" class="kpis"></section>
+<section class="grid">
+  <div class="card"><h2>失效类别分布</h2><div id="cats"></div></div>
+  <div class="card"><h2>模块缺陷数</h2><div id="mods"></div></div>
+</section>
+<section class="card"><h2>风险预警</h2><ul id="risks"></ul></section>
+<section class="card"><h2>缺陷明细</h2><table><thead><tr><th>编号</th><th>描述</th><th>模块</th><th>严重度</th><th>归类</th><th>状态</th><th>来源</th></tr></thead><tbody id="rows"></tbody></table></section>
+<script src="app.js"></script>
+</body>
+</html>

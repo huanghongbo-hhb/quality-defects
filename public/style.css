@@ -1,0 +1,12 @@
+:root{--bg:#f5f7fa;--card:#fff;--ink:#1f2937;--muted:#6b7280;--accent:#2563eb;--bad:#dc2626;--warn:#d97706}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);padding:24px;max-width:1200px;margin:auto}
+header h1{margin:0;font-size:24px}header p{margin:4px 0 20px;color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:12px}
+.kpi{background:var(--card);border-radius:10px;padding:16px}.kpi b{display:block;font-size:28px}.kpi span{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:var(--card);border-radius:10px;padding:16px;margin-bottom:12px}.card h2{font-size:15px;margin:0 0 12px}
+.bar{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:13px}.bar i{height:10px;background:var(--accent);border-radius:5px}.bar em{color:var(--muted);font-style:normal}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:8px;border-bottom:1px solid #eef0f3}th{color:var(--muted);font-weight:500}
+.sev-致命{color:var(--bad);font-weight:600}.sev-严重{color:var(--warn);font-weight:600}
+#risks li{margin:6px 0;font-size:14px}
+@media(max-width:720px){.kpis{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
